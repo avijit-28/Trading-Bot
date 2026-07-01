@@ -1,0 +1,30 @@
+2026-07-01 12:59:39 | INFO     | trading_bot.orders | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-07-01 12:59:39 | DEBUG    | trading_bot.client | REQUEST POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1782890979462, 'recvWindow': 5000}
+2026-07-01 12:59:40 | DEBUG    | trading_bot.client | RESPONSE status=401 body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-07-01 12:59:40 | ERROR    | trading_bot.client | API ERROR status=401 code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-07-01 12:59:40 | ERROR    | trading_bot.orders | Order REJECTED by Binance: Invalid API-key, IP, or permissions for action | binance_code=-2015 | http_status=401
+2026-07-01 12:59:40 | ERROR    | trading_bot.cli | Binance rejected the order: Invalid API-key, IP, or permissions for action | binance_code=-2015 | http_status=401
+2026-07-01 13:12:24 | INFO     | trading_bot.orders | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-07-01 13:12:24 | DEBUG    | trading_bot.client | REQUEST POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1782891744170, 'recvWindow': 5000}
+2026-07-01 13:12:25 | DEBUG    | trading_bot.client | RESPONSE status=400 body={"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-07-01 13:12:25 | ERROR    | trading_bot.client | API ERROR status=400 code=-1021 msg=Timestamp for this request was 1000ms ahead of the server's time.
+2026-07-01 13:12:25 | ERROR    | trading_bot.orders | Order REJECTED by Binance: Timestamp for this request was 1000ms ahead of the server's time. | binance_code=-1021 | http_status=400
+2026-07-01 13:12:25 | ERROR    | trading_bot.cli | Binance rejected the order: Timestamp for this request was 1000ms ahead of the server's time. | binance_code=-1021 | http_status=400
+2026-07-01 13:14:15 | INFO     | trading_bot.orders | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-07-01 13:14:15 | DEBUG    | trading_bot.client | REQUEST POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1782891855585, 'recvWindow': 5000}
+2026-07-01 13:14:16 | DEBUG    | trading_bot.client | RESPONSE status=200 body={"orderId":18185258580,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"Iiml80WzFBRjwYDt5fsCEe","price":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1782891856294}
+2026-07-01 13:14:16 | INFO     | trading_bot.orders | Order ACCEPTED: orderId=18185258580 status=NEW
+2026-07-01 13:36:26 | INFO     | trading_bot.orders | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-07-01 13:36:26 | DEBUG    | trading_bot.client | REQUEST POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1782893186698, 'recvWindow': 5000}
+2026-07-01 13:36:28 | DEBUG    | trading_bot.client | RESPONSE status=200 body={"orderId":18189126975,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"53ME8G91iMXMhGe8yhBLpO","price":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1782893188193}
+2026-07-01 13:36:28 | INFO     | trading_bot.orders | Order ACCEPTED: orderId=18189126975 status=NEW
+2026-07-01 13:37:03 | INFO     | trading_bot.orders | Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': 5.0}
+2026-07-01 13:37:03 | DEBUG    | trading_bot.client | REQUEST POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': 5.0, 'timestamp': 1782893223268, 'recvWindow': 5000}
+2026-07-01 13:37:04 | DEBUG    | trading_bot.client | RESPONSE status=400 body={"code":-2019,"msg":"Margin is insufficient."}
+2026-07-01 13:37:04 | ERROR    | trading_bot.client | API ERROR status=400 code=-2019 msg=Margin is insufficient.
+2026-07-01 13:37:04 | ERROR    | trading_bot.orders | Order REJECTED by Binance: Margin is insufficient. | binance_code=-2019 | http_status=400
+2026-07-01 13:38:10 | INFO     | trading_bot.orders | Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': 5.0}
+2026-07-01 13:38:10 | DEBUG    | trading_bot.client | REQUEST POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': 5.0, 'timestamp': 1782893290545, 'recvWindow': 5000}
+2026-07-01 13:38:11 | DEBUG    | trading_bot.client | RESPONSE status=400 body={"code":-2019,"msg":"Margin is insufficient."}
+2026-07-01 13:38:11 | ERROR    | trading_bot.client | API ERROR status=400 code=-2019 msg=Margin is insufficient.
+2026-07-01 13:38:11 | ERROR    | trading_bot.orders | Order REJECTED by Binance: Margin is insufficient. | binance_code=-2019 | http_status=400
